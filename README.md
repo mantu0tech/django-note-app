@@ -160,22 +160,6 @@ This project is open source and available under the **MIT License**.
 
 Have questions? Reach out via GitHub issues or pull requests!
 
-```
-
----
-
-### 🔧 Tips for further polish (optional)
-
-✅ Add **API endpoints documentation**  
-✅ Add **authentication** (login/signup)  
-✅ Enable **unit tests** in Jenkins pipeline  
-
----
-
-If you want it **tailored with more details from the actual code (models/views/screenshots/API docs)** — you can paste parts of the code here and I’ll integrate them!
-::contentReference[oaicite:1]{index=1}
-```
-
 [1]: https://github.com/mantu0tech/django-note-app.git "GitHub - mantu0tech/django-note-app: used for jenkins and docker"
 
 
